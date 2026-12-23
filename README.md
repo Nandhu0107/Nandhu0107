@@ -49,6 +49,20 @@ An image-based prototype that analyzes uploaded traffic images and provides cong
 
 [View source code](https://github.com/Nandhu0107/Ontology-driven-deep-learning-framework-for-traffic-congestion-control)
 
+## More Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| [memory-chatbot-rag](https://github.com/Nandhu0107/memory-chatbot-rag) | Chatbot with persistent memory | Qwen2.5, ChromaDB |
+| [rag-document-qa](https://github.com/Nandhu0107/rag-document-qa) | Question answering over a document | LangChain, ChromaDB, Groq |
+| [english-french-translation](https://github.com/Nandhu0107/english-french-translation) | Fine-tuned MarianMT model with a web interface | Transformers, Gradio |
+| [email-spam-classifier-lstm](https://github.com/Nandhu0107/email-spam-classifier-lstm) | Spam classifier with 98.18% test accuracy | TensorFlow |
+| [energy-demand-forecasting](https://github.com/Nandhu0107/energy-demand-forecasting) | ARIMA, Prophet, and LSTM forecasts of electricity demand | TensorFlow, Prophet |
+| [video-speech-continuation](https://github.com/Nandhu0107/video-speech-continuation) | Video transcription, text prediction, and speech generation | FastAPI, Whisper, Chatterbox |
+| [coin-counter-opencv](https://github.com/Nandhu0107/coin-counter-opencv) | Counting touching coins in an image | OpenCV |
+| [lstm-music-composer](https://github.com/Nandhu0107/lstm-music-composer) | Piano music generation from MIDI files | Keras, music21 |
+| [spelling-autocorrect](https://github.com/Nandhu0107/spelling-autocorrect) | Edit-distance spelling correction | NLTK |
+
 ## Research
 
 **Ontology-Driven Deep Learning Framework for Intelligent Traffic Congestion Control and Network Risk Prediction**
