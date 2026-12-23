@@ -53,15 +53,16 @@ An image-based prototype that analyzes uploaded traffic images and provides cong
 
 | Project | Description | Technologies |
 |---|---|---|
-| [memory-chatbot-rag](https://github.com/Nandhu0107/memory-chatbot-rag) | Chatbot with persistent memory | Qwen2.5, ChromaDB |
-| [rag-document-qa](https://github.com/Nandhu0107/rag-document-qa) | Question answering over a document | LangChain, ChromaDB, Groq |
-| [english-french-translation](https://github.com/Nandhu0107/english-french-translation) | Fine-tuned MarianMT model with a web interface | Transformers, Gradio |
-| [email-spam-classifier-lstm](https://github.com/Nandhu0107/email-spam-classifier-lstm) | Spam classifier with 98.18% test accuracy | TensorFlow |
-| [energy-demand-forecasting](https://github.com/Nandhu0107/energy-demand-forecasting) | ARIMA, Prophet, and LSTM forecasts of electricity demand | TensorFlow, Prophet |
-| [video-speech-continuation](https://github.com/Nandhu0107/video-speech-continuation) | Video transcription, text prediction, and speech generation | FastAPI, Whisper, Chatterbox |
-| [coin-counter-opencv](https://github.com/Nandhu0107/coin-counter-opencv) | Counting touching coins in an image | OpenCV |
-| [lstm-music-composer](https://github.com/Nandhu0107/lstm-music-composer) | Piano music generation from MIDI files | Keras, music21 |
-| [spelling-autocorrect](https://github.com/Nandhu0107/spelling-autocorrect) | Edit-distance spelling correction | NLTK |
+| [Online Clothing Store](https://github.com/Nandhu0107/Clothing-store-nextjs) | Store with cart, checkout, payments, and an admin panel | Next.js, TypeScript, PostgreSQL |
+| [Memory Chatbot with RAG](https://github.com/Nandhu0107/Memory-chatbot-rag) | Chatbot with persistent memory | Qwen2.5, ChromaDB |
+| [RAG Document Question Answering](https://github.com/Nandhu0107/RAG-document-qa) | Question answering over a document | LangChain, ChromaDB, Groq |
+| [English to French Translation](https://github.com/Nandhu0107/English-french-translation) | Fine-tuned MarianMT model with a web interface | Transformers, Gradio |
+| [Email Spam Classifier](https://github.com/Nandhu0107/Email-spam-classifier-lstm) | Spam classifier with 98.18% test accuracy | TensorFlow |
+| [Energy Demand Forecasting](https://github.com/Nandhu0107/Energy-demand-forecasting) | ARIMA, Prophet, and LSTM forecasts of electricity demand | TensorFlow, Prophet |
+| [Video Speech Continuation](https://github.com/Nandhu0107/Video-speech-continuation) | Video transcription, text prediction, and speech generation | FastAPI, Whisper, Chatterbox |
+| [Coin Counter with OpenCV](https://github.com/Nandhu0107/Coin-counter-opencv) | Counting touching coins in an image | OpenCV |
+| [LSTM Music Composer](https://github.com/Nandhu0107/LSTM-music-composer) | Piano music generation from MIDI files | Keras, music21 |
+| [Spelling Autocorrect](https://github.com/Nandhu0107/Spelling-autocorrect) | Edit-distance spelling correction | NLTK |
 
 ## Research
 
